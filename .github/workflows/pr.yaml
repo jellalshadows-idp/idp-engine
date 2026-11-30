@@ -190,7 +190,7 @@ jobs:
     # (ADR-0004), so this job holds no secret and saves no cache (ADR-0031).
     services:
       floci:
-        image: floci/floci:2.4.0@sha256:5ee85db604c4aa74ac76e07ea5cc83086f37bb472bf3dbb97e34019e48efae9c
+        image: floci/floci:2.5.0@sha256:a0fbf944d7f338cc0856f1ef83831ea749ff2be71956eb7a7fce08fc21458e19
         ports:
           - "4566:4566"
         volumes:
